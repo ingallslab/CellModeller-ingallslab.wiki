@@ -14,7 +14,7 @@ conda activate cellmodeller
 Use the Git command to clone the CellModeller repository to your local machine:
 
 ```
-https://github.com/ingallslab/CellModeller-ingallslab.git
+git clone https://github.com/ingallslab/CellModeller-ingallslab.git
 ```
 
 ## Install CellModeller
