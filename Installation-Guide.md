@@ -48,7 +48,7 @@ To make sure there is no problem and you can use CellModeller, run the following
 python Scripts/batch.py Examples/Tutorial_1/Tutorial_1a.py
 `
 
-Also, if you have a GUI you can run the following command to open the CellModeller GUI:
+Also, your operating system has a graphical desktop environment, you can run the following command to open the CellModeller GUI:
 
 `
 python Scripts/CellModellerGUI.py
