@@ -21,7 +21,7 @@ git clone https://github.com/ingallslab/CellModeller-ingallslab.git
 Navigate to the directory containing the cloned repository. Then, install TrackRefiner and its dependencies in editable mode using:
 
 ```
-cd personal-CellModeller
+cd CellModeller-ingallslab
 pip install -e .
 ```
 
